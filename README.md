@@ -74,7 +74,7 @@ This repo documents exactly how that becomes an SEO superweapon.
 
 ---
 
-# 1. Why DFH Creates SEO Power
+# 1. Why HESS/DFH Creates SEO Power
 
 HESS solves the oldest SEO problem:  
 **Search engines guess. Domains declare.**
